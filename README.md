@@ -1,1 +1,2 @@
-# hw6-jclaybon2
+Author: Joshua-James Claybon
+GitHub ID: jclaybon2
